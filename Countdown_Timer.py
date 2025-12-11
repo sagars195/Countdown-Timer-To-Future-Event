@@ -311,7 +311,7 @@ class CountdownFrame(wx.Frame):
                 if years > 0:
                     parts.append(f"{years}y")
                 if months > 0 or years > 0:
-                    parts.append(f"{months}m")
+                    parts.append(f"{months}mo")
                 if days > 0 or months > 0 or years > 0:
                     parts.append(f"{days}d")
                 parts.append(f"{hours:02d}h")
