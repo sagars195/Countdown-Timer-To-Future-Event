@@ -92,7 +92,7 @@ class CountdownFrame(wx.Frame):
         time_label.SetFont(wx.Font(11, wx.FONTFAMILY_DEFAULT, wx.FONTSTYLE_NORMAL, wx.FONTWEIGHT_BOLD))
         time_label.SetForegroundColour(text_fg)
 
-        self.hour_txt = wx.TextCtrl(time_panel, value="12", size=(40, -1), style=wx.TE_CENTER)
+        self.hour_txt = wx.TextCtrl(time_panel, value="00", size=(40, -1), style=wx.TE_CENTER)
         self.minute_txt = wx.TextCtrl(time_panel, value="00", size=(40, -1), style=wx.TE_CENTER)
         self.second_txt = wx.TextCtrl(time_panel, value="00", size=(40, -1), style=wx.TE_CENTER)
         for t in (self.hour_txt, self.minute_txt, self.second_txt):
@@ -262,7 +262,7 @@ class CountdownFrame(wx.Frame):
 
         # Reset input fields
         self.event_input.SetValue("")
-        self.hour_txt.SetValue("12")
+        self.hour_txt.SetValue("00")
         self.minute_txt.SetValue("00")
         self.second_txt.SetValue("00")
 
