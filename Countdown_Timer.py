@@ -88,7 +88,7 @@ class CountdownFrame(wx.Frame):
         time_panel.SetBackgroundColour(card)
         time_sizer = wx.BoxSizer(wx.HORIZONTAL)
 
-        time_label = wx.StaticText(time_panel, label="Time (HH MM SS):")
+        time_label = wx.StaticText(time_panel, label="Time (HH MM SS)(24 hr format):")
         time_label.SetFont(wx.Font(11, wx.FONTFAMILY_DEFAULT, wx.FONTSTYLE_NORMAL, wx.FONTWEIGHT_BOLD))
         time_label.SetForegroundColour(text_fg)
 
